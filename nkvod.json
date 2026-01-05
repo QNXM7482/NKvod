@@ -1,0 +1,44 @@
+﻿{
+  "website_info": {
+    "official_url": "https://nkvod.org/",
+    "resource_type": "影视资源聚合平台",
+    "update_time": "2026-01",
+    "access_note": "公开免费访问，含多类型影视资源"
+  },
+  "resources": {
+    "电视剧": [
+      {"name": "白月梵星", "episodes": "全40集", "year": 2025, "note": "古装仙侠"},
+      {"name": "书卷一梦", "episodes": "全40集", "year": 2025, "note": "古代言情"},
+      {"name": "折腰", "episodes": "全36集", "year": 2025, "note": "古装喜剧"},
+      {"name": "凡人修仙传：人界篇", "episodes": "全52集", "year": 2025, "note": "玄幻修真"},
+      {"name": "以爱为营2", "episodes": "全32集", "year": 2025, "note": "都市甜宠"}
+    ],
+    "电影": [
+      {"name": "GLASGOW 2025", "version": "高清", "type": "剧情"},
+      {"name": "侏儒怪", "version": "高清", "type": "奇幻"},
+      {"name": "背后有人2025", "version": "HD国语", "type": "悬疑"},
+      {"name": "炫舞我人生", "version": "HD国语", "type": "青春励志"},
+      {"name": "深海危机2", "version": "4K超清", "type": "动作灾难"},
+      {"name": "长安诡事录", "version": "HD中字", "type": "古装悬疑"}
+    ],
+    "最新剧集": [
+      {"name": "玛嘉烈与大卫系列丝丝", "language": "粤语", "update": "更新至第15集"},
+      {"name": "孤独的美食家2025除夕特别篇", "update": "更新至第01集"},
+      {"name": "黑暗荣耀3", "language": "韩语", "update": "更新至第08集"},
+      {"name": "繁花续集", "language": "国语", "update": "更新至第12集"}
+    ],
+    "综艺": [
+      {"name": "2025SBS演技大赏", "status": "完结", "type": "颁奖礼"},
+      {"name": "热雪沸腾的我们", "update": "更新至2025-12-30期", "type": "户外竞技"},
+      {"name": "奔跑吧第九季", "update": "更新至第10期", "type": "户外真人秀"},
+      {"name": "向往的生活第八季", "update": "更新至第06期", "type": "慢综艺"}
+    ],
+    "动漫": [
+      {"name": "我与灾厄一同升级动态漫", "update": "更新至第40集", "type": "玄幻"},
+      {"name": "诡异末世：我的丧葬店竟然能买通全世界", "update": "更新至60集", "type": "悬疑"},
+      {"name": "斗罗大陆2绝世唐门", "update": "更新至第80集", "type": "玄幻热血"},
+      {"name": "斗破苍穹年番", "update": "更新至第120集", "type": "玄幻冒险"}
+    ]
+  }
+}
+
